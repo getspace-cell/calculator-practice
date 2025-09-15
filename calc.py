@@ -7,20 +7,6 @@ def subtract(a, b):
 def multiply(a, b):
     return a * b
 
-def divide(a, b):
-    return a / b
-
-def main():
-    print("Консольный калькулятор")
-
-    a = input("Введите первое число: ")
-    b = input("Введите второе число: ")
-
-    a = int(a)
-    b = int(b)
-
-    op = input("Введите операцию (+, -, *, /): ")
-
     if op == '+':
         print("Результат:", add(a, b))
     elif op == '-':
